@@ -1,0 +1,345 @@
+/* Only the integration landing opts into this editorial composition. */
+body.page-masticadas-integracion .mm-ch-v2 {
+    --integration-reading: 72rem; /* 640px text plus canvas gutters. */
+    --integration-wide: 116rem; /* 1080px content plus canvas gutters. */
+}
+
+body.page-masticadas-integracion .mm-integration-opening {
+    background: var(--surface-1);
+}
+
+body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-hero,
+body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-real {
+    background: transparent;
+}
+
+body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-hero::before {
+    display: none;
+}
+
+body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-real {
+    padding-block: 2.4rem clamp(4rem, 5vw, 6.4rem);
+}
+
+body.page-masticadas-integracion .mm-ch-v2-real > .mm-canvas {
+    max-width: 112rem;
+}
+
+body.page-masticadas-integracion .mm-ch-v2-exp--lead {
+    max-width: 104rem;
+    gap: 2.4rem;
+}
+
+body.page-masticadas-integracion .mm-ch-v2-real .mm-integration-lead__img {
+    aspect-ratio: auto;
+    width: 100%;
+    height: auto;
+}
+
+body.page-masticadas-integracion .mm-ch-v2-real .mm-ch-v2-testimonial {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+body.page-masticadas-integracion .mm-ch-v2-what {
+    padding-block: clamp(4rem, 5vw, 6.4rem);
+    background: var(--surface-0);
+}
+
+body.page-masticadas-integracion .mm-ch-v2-what > .mm-canvas--narrow {
+    max-width: var(--integration-reading);
+}
+
+body.page-masticadas-integracion .mm-integration-scenes {
+    max-width: var(--integration-wide);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.4rem;
+    margin-block: 3.2rem;
+}
+
+body.page-masticadas-integracion .mm-integration-scenes .mm-ch-v2-real__frame {
+    aspect-ratio: 4 / 3;
+    background: var(--surface-0);
+}
+
+/* Preserve the complete collage and edge participants inside equal photo frames. */
+body.page-masticadas-integracion .mm-integration-scenes .mm-ch-v2-ruby__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+body.page-masticadas-integracion .mm-integration-evidence {
+    padding-block: clamp(4rem, 5vw, 6.4rem);
+    background: var(--surface-1);
+}
+
+body.page-masticadas-integracion .mm-integration-evidence > .mm-canvas,
+body.page-masticadas-integracion .mm-ch-v2-intro > .mm-canvas {
+    max-width: var(--integration-wide);
+}
+
+body.page-masticadas-integracion .mm-integration-evidence .mm-v2-title {
+    max-width: 30ch;
+    margin-bottom: 3.2rem;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials__item {
+    display: grid;
+    grid-template-rows: auto auto;
+    align-content: start;
+    min-width: 0;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials__item > figure:first-child {
+    margin: 0;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials .mm-ch-v2-real__frame {
+    aspect-ratio: 1708 / 717;
+    background: var(--surface-1);
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials .mm-ch-v2-real__frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial {
+    grid-template-rows: auto auto;
+    align-items: start;
+    justify-items: start;
+    margin: 2.4rem 0 0;
+    row-gap: 1.4rem;
+}
+
+body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial__quote {
+    max-width: none;
+    margin: 0;
+    font-size: clamp(2rem, 1.8vw, 2.2rem);
+    line-height: 1.55;
+    text-align: left;
+    text-wrap: pretty;
+}
+
+body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-testimonial__cite {
+    grid-row: 2;
+    justify-content: flex-start;
+    justify-self: start;
+    margin: 0;
+}
+
+
+body.page-masticadas-integracion .mm-ch-v2-intro {
+    padding-block: clamp(4rem, 5vw, 6.4rem) 0;
+    background: var(--surface-0);
+}
+
+body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__grid {
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr);
+    align-items: start;
+    gap: clamp(3.2rem, 4vw, 4.8rem);
+}
+
+body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__figure {
+    margin-top: .4rem;
+}
+
+body.page-masticadas-integracion .mm-ch-v2-intro .mm-campaign-bio-quote {
+    max-width: none;
+    margin: 2.8rem 0 0;
+    padding-left: 2rem;
+    border-left: 2px solid rgba(79,108,255,.45);
+    text-align: left;
+}
+
+body.page-masticadas-integracion .mm-campaign-bio-quote blockquote {
+    font-size: 1.8rem;
+    line-height: 1.55;
+    text-align: left;
+}
+
+body.page-masticadas-integracion .mm-campaign-bio-quote figcaption {
+    justify-content: flex-start;
+}
+
+body.page-masticadas-integracion .mm-masticadas-explore {
+    padding-top: clamp(3.2rem, 4vw, 4.8rem);
+    background: var(--surface-1);
+}
+
+@media (max-width: 800px) {
+    body.page-masticadas-integracion .mm-integration-testimonials,
+    body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3.2rem;
+    }
+
+    body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial {
+        grid-template-rows: auto auto;
+    }
+
+
+    /* One readable photograph per row on small screens, without a slider. */
+    body.page-masticadas-integracion .mm-integration-scenes {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.4rem;
+    }
+
+    body.page-masticadas-integracion .mm-integration-scenes > figure {
+        min-width: 0;
+        margin: 0;
+    }
+
+}
+
+/* Fill gallery frames; the original uncropped files remain available in the lightbox. */
+body.page-masticadas-integracion .mm-integration-scenes img[src*="masticada-ruby"] {
+    object-position: 50% 50%;
+}
+
+body.page-masticadas-integracion .mm-integration-scenes img[src*="masticada-wyeworks"] {
+    object-position: 50% 48%;
+}
+
+/* Silver River needs its original wide frame to keep the people at both edges. */
+body.page-masticadas-integracion .mm-integration-scenes figure:has(img[src*="silver-river-grupo"]) .mm-ch-v2-real__frame {
+    aspect-ratio: 1.9;
+}
+
+body.page-masticadas-integracion .mm-integration-scenes img[src*="silver-river-grupo"] {
+    object-position: 50% 100%;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials img[src*="fernandez"] {
+    object-position: 50% 50%;
+}
+
+body.page-masticadas-integracion .mm-integration-testimonials img[src*="pianopiano"] {
+    object-position: 50% 60%;
+}
+
+body.page-masticadas-integracion .mm-integration-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: zoom-in;
+    border-radius: inherit;
+}
+
+body.page-masticadas-integracion .mm-integration-photo img {
+    cursor: zoom-in;
+    transition: filter 140ms ease;
+}
+
+body.page-masticadas-integracion .mm-integration-photo:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: -4px;
+}
+
+@media (hover: hover) {
+    body.page-masticadas-integracion .mm-integration-photo:hover img {
+        filter: brightness(1.04);
+    }
+}
+
+body.page-masticadas-integracion .pswp {
+    z-index: 10000;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.page-masticadas-integracion .mm-integration-photo img {
+        transition: none;
+    }
+}
+
+/* The Silver River excerpt stays light; the full account reads as prose. */
+body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote {
+    max-width: 72rem;
+}
+
+body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote.is-expanded {
+    font-size: clamp(1.9rem, 1.8vw, 2.2rem);
+    font-style: normal;
+    text-align: left;
+}
+
+body.page-masticadas-integracion .mm-matias-quote p {
+    margin: 0 0 1.6rem;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+}
+
+body.page-masticadas-integracion .mm-matias-quote p:last-child {
+    margin-bottom: 0;
+}
+
+body.page-masticadas-integracion .mm-matias-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 4.4rem;
+    padding: 0 .4rem;
+    margin: -.4rem 0 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink-2);
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    line-height: 1.4;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+    cursor: pointer;
+}
+
+body.page-masticadas-integracion .mm-matias-toggle:hover {
+    color: var(--ink);
+}
+
+body.page-masticadas-integracion .mm-matias-toggle:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 4px;
+}
+
+body.page-masticadas-integracion .mm-matias-toggle:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+}
+
+@media (min-width: 801px) {
+    body.page-masticadas-integracion .mm-ch-v2-real .mm-ch-v2-testimonial {
+        max-width: 76.8rem;
+    }
+}
+
+/* Keep the expanded account, signature and disclosure on the same reading edge. */
+body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote.is-expanded ~ .mm-testimonial__cite,
+body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
+    width: min(100%, 72rem);
+    justify-self: center;
+    justify-content: flex-start;
+}
+
+body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
+    margin-top: -1.4rem;
+    padding-inline: 0;
+}
+
+@media (max-width: 560px) {
+    body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
+        margin-top: -1.2rem;
+    }
+}
