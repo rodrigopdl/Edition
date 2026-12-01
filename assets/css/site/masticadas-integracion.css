@@ -214,13 +214,8 @@ body.page-masticadas-integracion .mm-integration-scenes img[src*="masticada-wyew
     object-position: 50% 48%;
 }
 
-/* Silver River needs its original wide frame to keep the people at both edges. */
-body.page-masticadas-integracion .mm-integration-scenes figure:has(img[src*="silver-river-grupo"]) .mm-ch-v2-real__frame {
-    aspect-ratio: 1.9;
-}
-
 body.page-masticadas-integracion .mm-integration-scenes img[src*="silver-river-grupo"] {
-    object-position: 50% 100%;
+    object-position: 50% 50%;
 }
 
 body.page-masticadas-integracion .mm-integration-testimonials img[src*="fernandez"] {
