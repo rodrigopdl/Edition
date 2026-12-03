@@ -18,15 +18,46 @@
         <section class="mm-home-offers" id="mm-home-ways" aria-labelledby="home-masticadas-title">
             <div class="mm-canvas">
                 <div class="mm-home-masticadas">
-                    {{> "masticada-plate"}}
+                    <figure class="mm-home-masticadas__photo">
+                        <div class="mm-home-masticadas__frame mm-ch-v2-real__frame">
+                            <img
+                                src="{{asset "images/masticada-silver-river-ronda.jpg"}}"
+                                alt="Participantes sentados en ronda durante una conversación grupal"
+                                width="2000"
+                                height="1126"
+                            >
+                        </div>
+                        <figcaption class="mm-home-masticadas__caption">Masticada con Silver River.</figcaption>
+                    </figure>
 
                     <div class="mm-home-masticadas__copy">
-                        <h2 id="home-masticadas-title">Las masticadas.</h2>
-                        <p class="mm-home-masticadas__subtitle">90 minutos para conectar como equipo.</p>
-                        <p class="mm-home-offer__description">Experiencias grupales para reflexionar, compartir perspectivas y aprender unos de otros.</p>
-                        <a href="/masticadas/" class="mm-btn mm-btn--primary mm-home-offer__cta">Conocé las masticadas</a>
+                        <h2 id="home-masticadas-title">Una conversación que acerca a tu equipo.</h2>
+                        <p class="mm-home-offer__description">90 minutos reflexionando juntos, a partir de historias que dejan mucho para masticar.</p>
+                        <a href="/masticadas-bestia" class="mm-btn mm-btn--primary mm-home-offer__cta">Conocé las masticadas</a>
                     </div>
                 </div>
+
+                <figure class="mm-testimonial__figure mm-home-masticadas__testimonial">
+                    <blockquote class="mm-testimonial__quote">
+                        <span class="mm-testimonial__mark" aria-hidden="true">“</span>El equipo salió súper motivado y más conectado de la masticada.
+                    </blockquote>
+                    <figcaption class="mm-testimonial__cite">
+                        <div class="mm-testimonial__avatar">
+                            <img
+                                src="{{asset "images/joaco.jpeg"}}"
+                                alt=""
+                                class="mm-testimonial__avatar-img"
+                                width="100"
+                                height="100"
+                                loading="lazy"
+                            >
+                        </div>
+                        <div class="mm-testimonial__person">
+                            <span class="mm-testimonial__name">Joaquín Fernández</span>
+                            <span class="mm-testimonial__role">Socio, Fernández Secco &amp; Asociados</span>
+                        </div>
+                    </figcaption>
+                </figure>
             </div>
         </section>
     </div>
