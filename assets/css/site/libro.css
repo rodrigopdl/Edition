@@ -637,7 +637,7 @@ body:has(.mm-lib),
     grid-row: 1;
 }
 
-/* Info zone (Libro impreso + $590, or the Kindle/Papel line) fills row 2 and
+/* Info zone (Libro impreso + precio, or the Kindle/Papel line) fills row 2 and
    stacks its own contents, centered vertically so short and tall info blocks
    both keep the CTA on the shared row 3. */
 .mm-lib .mm-lib-buy__info {
@@ -679,7 +679,7 @@ body:has(.mm-lib),
     line-height: 1;
 }
 
-/* "$590" — un poco más de presencia */
+/* Precio del libro impreso */
 .mm-lib .mm-lib-buy__channel-price {
     font-family: var(--font-display);
     font-size: clamp(1.8rem, 1.7vw, 2.1rem);
