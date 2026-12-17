@@ -14,11 +14,13 @@
 
             <h1 class="single-title mm-post-title">{{title}}</h1>
 
-            {{#if custom_excerpt}}
-                <div class="single-excerpt mm-post-excerpt">
-                    {{custom_excerpt}}
-                </div>
-            {{/if}}
+            {{^is "post"}}
+                {{#if custom_excerpt}}
+                    <div class="single-excerpt mm-post-excerpt">
+                        {{custom_excerpt}}
+                    </div>
+                {{/if}}
+            {{/is}}
 
             <div class="author-name" style="display: none;">{{authors}}</div>
 
