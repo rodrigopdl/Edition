@@ -2,7 +2,7 @@
 
 <main class="homepage-main mm-v2 mm-home-refresh">
 
-    {{!-- A continuous opening: purpose and team experience. --}}
+    {{!-- A continuous opening: purpose and weekly reading. --}}
     <div class="mm-home-opening">
         <section class="mm-v2-hero" aria-labelledby="hero-title">
             <div class="mm-canvas mm-canvas--wide">
@@ -15,54 +15,106 @@
             </div>
         </section>
 
-        <section class="mm-home-offers" id="mm-home-ways" aria-labelledby="home-masticadas-title">
+        {{!-- 2. Bocados: suscripción y último publicado --}}
+        <section class="mm-boc-sub" id="bocados" aria-labelledby="boc-sub-title">
             <div class="mm-canvas">
-                <div class="mm-home-masticadas">
-                    <figure class="mm-home-masticadas__photo">
-                        <div class="mm-home-masticadas__frame mm-ch-v2-real__frame">
-                            <img
-                                src="{{asset "images/masticada-silver-river-ronda.jpg"}}"
-                                alt="Participantes sentados en ronda durante una conversación grupal"
-                                width="2000"
-                                height="1126"
-                            >
-                        </div>
-                        <figcaption class="mm-home-masticadas__caption">Masticada con Silver River.</figcaption>
-                    </figure>
+                <div class="mm-boc-sub__inner">
 
-                    <div class="mm-home-masticadas__copy">
-                        <h2 id="home-masticadas-title">Una conversación que acerca a tu equipo.</h2>
-                        <p class="mm-home-offer__description">Una experiencia presencial para reflexionar juntos, a partir de historias que dejan mucho para masticar.</p>
-                        <a href="/masticadas-bestia" class="mm-btn mm-btn--primary mm-home-offer__cta">Conocé las masticadas</a>
+                    {{!-- Columna izquierda: suscripción (acción principal). --}}
+                    <div class="mm-boc-sub__subscribe">
+                        <h2 class="mm-boc-sub__title" id="boc-sub-title">Empezá con un bocado cada <span class="mm-accent">miércoles.</span></h2>
+                        <p class="mm-boc-sub__lede">Una historia corta para dejarte pensando el resto de la semana.</p>
+
+                        {{#if @site.members_enabled}}
+                        {{#unless @site.members_invite_only}}
+                        {{#unless @member}}
+                        <form class="mm-boc-sub__form mm-bocados__form" data-members-form>
+                            <label for="mm-boc-sub-email" class="mm-visually-hidden">Tu email</label>
+                            <div class="mm-bocados__field">
+                                <input
+                                    id="mm-boc-sub-email"
+                                    class="mm-bocados__input"
+                                    type="email"
+                                    name="email"
+                                    data-members-email
+                                    placeholder="Tu correo electrónico"
+                                    required="true"
+                                >
+                                <button class="mm-bocados__btn" type="submit" aria-label="Suscribirse a Bocados">
+                                    Quiero recibirlos
+                                </button>
+                            </div>
+                            <p class="mm-boc-sub__note">Gratis, directo a tu correo.</p>
+                            <p class="error-message"></p>
+                            <p class="success-message"></p>
+                        </form>
+                        {{/unless}}
+                        {{/unless}}
+                        {{/if}}
                     </div>
-                </div>
 
-                <figure class="mm-testimonial__figure mm-home-masticadas__testimonial">
-                    <blockquote class="mm-testimonial__quote">
-                        <span class="mm-testimonial__mark" aria-hidden="true">“</span>El equipo salió súper motivado y más conectado de la masticada.
-                    </blockquote>
-                    <figcaption class="mm-testimonial__cite">
-                        <div class="mm-testimonial__avatar">
-                            <img
-                                src="{{asset "images/joaco.jpeg"}}"
-                                alt=""
-                                class="mm-testimonial__avatar-img"
-                                width="100"
-                                height="100"
-                                loading="lazy"
-                            >
-                        </div>
-                        <div class="mm-testimonial__person">
-                            <span class="mm-testimonial__name">Joaquín Fernández</span>
-                            <span class="mm-testimonial__role">Socio, Fernández Secco &amp; Asociados</span>
-                        </div>
-                    </figcaption>
-                </figure>
+                    {{!-- Columna derecha: muestra del contenido — último bocado (dinámico,
+                         misma lógica que usaba la sección inferior) + link al archivo.
+                         Imagen + "Último bocado" + título, todo clickeable. --}}
+                    <div class="mm-boc-sub__sample">
+                        {{#get "posts" limit="1" as |latest|}}
+                            {{#foreach latest}}
+                                <a href="{{url}}" class="mm-boc-sub__latest">
+                                    {{#if feature_image}}
+                                        <span class="mm-boc-sub__latest-media">
+                                            <img
+                                                src="{{img_url feature_image size="s"}}"
+                                                srcset="{{img_url feature_image size="s"}} 1x, {{img_url feature_image size="m"}} 2x"
+                                                alt="{{title}}"
+                                                class="mm-boc-sub__latest-img"
+                                                loading="lazy"
+                                                width="320"
+                                                height="200"
+                                            >
+                                        </span>
+                                    {{/if}}
+                                    <span class="mm-boc-sub__latest-body">
+                                        <span class="mm-boc-sub__latest-eyebrow">Último bocado</span>
+                                        <span class="mm-boc-sub__latest-title">{{title}}</span>
+                                    </span>
+                                </a>
+                            {{/foreach}}
+                        {{/get}}
+
+                        <a href="/bocados/" class="mm-boc-sub__archive-link">Ver todos los bocados <span aria-hidden="true">→</span></a>
+                    </div>
+
+                </div>
             </div>
         </section>
     </div>
 
-    {{!-- 3. Bio --}}
+    {{!-- 3. Masticadas --}}
+    <section class="mm-home-offers" id="mm-home-ways" aria-labelledby="home-masticadas-title">
+        <div class="mm-canvas">
+            <div class="mm-home-masticadas">
+                <figure class="mm-home-masticadas__photo">
+                    <div class="mm-home-masticadas__frame mm-ch-v2-real__frame">
+                        <img
+                            src="{{asset "images/masticada-silver-river-ronda.jpg"}}"
+                            alt="Participantes sentados en ronda durante una conversación grupal"
+                            width="2000"
+                            height="1126"
+                        >
+                    </div>
+                    <figcaption class="mm-home-masticadas__caption">Masticada con Silver River.</figcaption>
+                </figure>
+
+                <div class="mm-home-masticadas__copy">
+                    <h2 id="home-masticadas-title">Una pausa para trabajar <span class="mm-accent">mejor juntos.</span></h2>
+                    <p class="mm-home-offer__description">Una experiencia presencial de 90 minutos para que tu equipo salga del piloto automático, se conozca mejor y converse sobre cómo trabaja.</p>
+                    <a href="/masticadas-bestia" class="mm-btn mm-btn--primary mm-home-offer__cta">Conocé las masticadas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{!-- 4. Bio --}}
     <section class="mm-intro" aria-labelledby="intro-title">
         <div class="mm-canvas">
             <div class="mm-intro__grid">
@@ -86,8 +138,8 @@
                     <div class="mm-prose mm-prose--intro">
                         <p>Durante más de diez años trabajé en WyeWorks, una consultora de software uruguaya. Empecé como desarrollador, después lideré equipos y terminé trabajando codo a codo con el CEO, ayudándolo a pensar los desafíos de la empresa.</p>
                         <p>En ese camino descubrí que los problemas más difíciles rara vez eran técnicos. Tenían que ver con las personas, con lo que nos pasa por dentro y cómo eso influye en nuestra manera de relacionarnos.</p>
-                        <p>Y fui descubriendo cuánto ayuda detenernos a reflexionar para entender mejor lo que nos pasa. Sobre todo cuando lo hacemos con otros, compartiendo lo que pensamos y escuchando otras maneras de ver las cosas.</p>
-                        <p>Por eso creé <em>Para masticar</em>: para ayudar a personas y equipos a hacer de la reflexión un hábito.</p>
+                        <p>También descubrí cuánto ayuda parar a pensar. Sobre todo cuando lo hacemos con otros.</p>
+                        <p>Por eso creé <em>Para masticar</em>. Escribo bocados, publico libros y llevo estas conversaciones a personas y equipos. Todo con un mismo propósito. Hacer de la reflexión un hábito.</p>
                     </div>
                 </div>
             </div>
@@ -119,79 +171,6 @@
                     </div>
                 </figcaption>
             </figure>
-        </div>
-    </section>
-
-    {{!-- 4. Bocados: suscripción y último publicado --}}
-    <section class="mm-boc-sub" id="bocados" aria-labelledby="boc-sub-title">
-        <div class="mm-canvas">
-            <div class="mm-boc-sub__inner">
-
-                {{!-- Columna izquierda: suscripción (acción principal). --}}
-                <div class="mm-boc-sub__subscribe">
-                    <h2 class="mm-boc-sub__title" id="boc-sub-title">Un bocado cada <span class="mm-accent">miércoles.</span></h2>
-                    <p class="mm-boc-sub__lede">Un texto corto para dejarte pensando.</p>
-
-                    {{#if @site.members_enabled}}
-                    {{#unless @site.members_invite_only}}
-                    {{#unless @member}}
-                    <form class="mm-boc-sub__form mm-bocados__form" data-members-form>
-                        <label for="mm-boc-sub-email" class="mm-visually-hidden">Tu email</label>
-                        <div class="mm-bocados__field">
-                            <input
-                                id="mm-boc-sub-email"
-                                class="mm-bocados__input"
-                                type="email"
-                                name="email"
-                                data-members-email
-                                placeholder="nombre@email.com"
-                                required="true"
-                            >
-                            <button class="mm-bocados__btn" type="submit" aria-label="Suscribirse a Bocados">
-                                Quiero recibirlos
-                            </button>
-                        </div>
-                        <p class="mm-boc-sub__note">Gratis, directo a tu correo.</p>
-                        <p class="error-message"></p>
-                        <p class="success-message"></p>
-                    </form>
-                    {{/unless}}
-                    {{/unless}}
-                    {{/if}}
-                </div>
-
-                {{!-- Columna derecha: muestra del contenido — último bocado (dinámico,
-                     misma lógica que usaba la sección inferior) + link al archivo.
-                     Imagen + "Último bocado" + título, todo clickeable. --}}
-                <div class="mm-boc-sub__sample">
-                    {{#get "posts" limit="1" as |latest|}}
-                        {{#foreach latest}}
-                            <a href="{{url}}" class="mm-boc-sub__latest">
-                                {{#if feature_image}}
-                                    <span class="mm-boc-sub__latest-media">
-                                        <img
-                                            src="{{img_url feature_image size="s"}}"
-                                            srcset="{{img_url feature_image size="s"}} 1x, {{img_url feature_image size="m"}} 2x"
-                                            alt="{{title}}"
-                                            class="mm-boc-sub__latest-img"
-                                            loading="lazy"
-                                            width="320"
-                                            height="200"
-                                        >
-                                    </span>
-                                {{/if}}
-                                <span class="mm-boc-sub__latest-body">
-                                    <span class="mm-boc-sub__latest-eyebrow">Último bocado</span>
-                                    <span class="mm-boc-sub__latest-title">{{title}}</span>
-                                </span>
-                            </a>
-                        {{/foreach}}
-                    {{/get}}
-
-                    <a href="/bocados/" class="mm-boc-sub__archive-link">Ver todos los bocados <span aria-hidden="true">→</span></a>
-                </div>
-
-            </div>
         </div>
     </section>
 

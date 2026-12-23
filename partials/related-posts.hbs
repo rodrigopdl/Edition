@@ -4,7 +4,7 @@
         {{#if related}}
         <header class="mm-post-related__header">
             <h2 class="mm-v2-title mm-post-related__title">
-                Otros <span class="mm-accent">bocados.</span>
+                ¿Seguimos <span class="mm-accent">masticando?</span>
             </h2>
         </header>
 
@@ -12,11 +12,18 @@
             {{#foreach related}}
             <li class="related-card mm-post-related__item" data-related-post>
                 <a href="{{url}}" class="related-card-link mm-post-related__link">
-                    <div class="mm-post-related__meta">
-                        <time class="mm-post-related__date" datetime="{{date format="YYYY-MM-DD"}}">
-                            {{date format="D MMM YYYY"}}
-                        </time>
-                    </div>
+                    {{#if feature_image}}
+                        <div class="mm-post-related__cover">
+                            <img
+                                src="{{img_url feature_image size="s"}}"
+                                srcset="{{img_url feature_image size="s"}} 400w, {{img_url feature_image size="m"}} 750w, {{img_url feature_image size="l"}} 960w"
+                                sizes="(max-width: 767px) 90vw, (max-width: 991px) 45vw, 227px"
+                                alt=""
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                    {{/if}}
                     <h3 class="related-card-title mm-post-related__item-title">{{title}}</h3>
                     {{#if custom_excerpt}}
                         <p class="mm-post-related__excerpt">{{custom_excerpt}}</p>
@@ -31,8 +38,8 @@
         </ul>
 
         <p class="mm-post-related__footer">
-            <a href="/bocados" class="mm-post-related__archive">
-                Ver el archivo completo
+            <a href="/bocados/" class="mm-post-related__archive">
+                Ver todos los bocados
                 <span aria-hidden="true">→</span>
             </a>
         </p>

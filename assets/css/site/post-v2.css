@@ -811,18 +811,28 @@ body.post-template .mm-post-footer {
     color: var(--brand);
 }
 
-.mm-post-related__meta {
-    margin: 0 0 var(--space-3);
+.mm-post-related__cover {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: 3px solid #f1ece2;
+    margin-bottom: 1.6rem;
 }
 
-.mm-post-related__date {
-    font-family: var(--font-display);
-    font-size: 1.1rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    line-height: 1;
+.mm-post-related__cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .mm-post-related__cover img {
+        transition: transform .3s ease;
+    }
+
+    .mm-post-related__link:hover .mm-post-related__cover img {
+        transform: scale(1.035);
+    }
 }
 
 .mm-post-related__item-title {
@@ -838,6 +848,10 @@ body.post-template .mm-post-footer {
 }
 
 .mm-post-related__excerpt {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
     font-family: var(--font-post-body);
     font-size: 1.55rem;
     line-height: 1.55;
@@ -1056,11 +1070,6 @@ body.post-template .mm-post .share-link:hover {
         font-size: 1.45rem;
     }
 
-    .mm-post-related__date {
-        font-size: 1rem;
-        letter-spacing: 0.14em;
-    }
-
     .mm-post-related__footer {
         margin-top: var(--space-6);
     }
@@ -1234,7 +1243,7 @@ body.post-template .mm-post-masticadas {
     width: 100%;
     margin: 0;
     padding-block: clamp(4rem, 5vw, 6.4rem);
-    background: var(--surface-1);
+    background: #272c42;
     border: 0;
 }
 
@@ -1258,7 +1267,7 @@ body.post-template .mm-post-masticadas .mm-ceramic p {
 }
 
 body.post-template .mm-post-masticadas__copy h2 {
-    margin: 0 0 2.4rem;
+    margin: 0 0 1.2rem;
     font-family: var(--font-display);
     font-size: clamp(2.8rem, 3vw, 3.4rem);
     font-weight: 600;
@@ -1266,6 +1275,15 @@ body.post-template .mm-post-masticadas__copy h2 {
     letter-spacing: -.025em;
     text-wrap: balance;
     color: var(--ink);
+}
+
+body.post-template .mm-post-masticadas__copy p {
+    margin: 0 0 2.4rem;
+    font-family: var(--font-post-body);
+    font-size: clamp(1.8rem, 2vw, 2.1rem);
+    line-height: 1.55;
+    color: var(--ink-2);
+    text-wrap: balance;
 }
 
 body.post-template .mm-post-masticadas .mm-btn {

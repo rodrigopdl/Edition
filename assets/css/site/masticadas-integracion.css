@@ -1,340 +1,454 @@
-/* Only the integration landing opts into this editorial composition. */
-body.page-masticadas-integracion .mm-ch-v2 {
-    --integration-reading: 72rem; /* 640px text plus canvas gutters. */
-    --integration-wide: 116rem; /* 1080px content plus canvas gutters. */
+.mt-team {
+    --muted: #d6d0c5;
+    --paper: #f4f0e6;
+    --blue: #425ee3;
+    --rule: #404456;
+    --space: clamp(4.9rem, 6.1vw, 8.8rem);
+    --gap: clamp(3.2rem, 5vw, 7.2rem);
+    background: #222535;
+    color: var(--paper);
+    font: 400 clamp(1.8rem, 1.5vw, 2rem)/1.55 var(--font-post-body);
 }
 
-body.page-masticadas-integracion .mm-integration-opening {
-    background: var(--surface-1);
-}
-
-body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-hero,
-body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-real {
-    background: transparent;
-}
-
-body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-hero::before {
-    display: none;
-}
-
-body.page-masticadas-integracion .mm-integration-opening .mm-ch-v2-real {
-    padding-block: 2.4rem clamp(4rem, 5vw, 6.4rem);
-}
-
-body.page-masticadas-integracion .mm-ch-v2-real > .mm-canvas {
-    max-width: 112rem;
-}
-
-body.page-masticadas-integracion .mm-ch-v2-exp--lead {
-    max-width: 104rem;
-    gap: 2.4rem;
-}
-
-body.page-masticadas-integracion .mm-ch-v2-real .mm-integration-lead__img {
-    aspect-ratio: auto;
-    width: 100%;
-    height: auto;
-}
-
-body.page-masticadas-integracion .mm-ch-v2-real .mm-ch-v2-testimonial {
-    max-width: 64rem;
-    margin: 0 auto;
-}
-
-body.page-masticadas-integracion .mm-ch-v2-what {
-    padding-block: clamp(4rem, 5vw, 6.4rem);
-    background: var(--surface-0);
-}
-
-body.page-masticadas-integracion .mm-ch-v2-what > .mm-canvas--narrow {
-    max-width: var(--integration-reading);
-}
-
-body.page-masticadas-integracion .mm-integration-scenes {
-    max-width: var(--integration-wide);
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2.4rem;
-    margin-block: 3.2rem;
-}
-
-body.page-masticadas-integracion .mm-integration-scenes .mm-ch-v2-real__frame {
-    aspect-ratio: 4 / 3;
-    background: var(--surface-0);
-}
-
-/* Preserve the complete collage and edge participants inside equal photo frames. */
-body.page-masticadas-integracion .mm-integration-scenes .mm-ch-v2-ruby__img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    aspect-ratio: auto;
-    object-fit: cover;
-    object-position: center;
-}
-
-body.page-masticadas-integracion .mm-integration-evidence {
-    padding-block: clamp(4rem, 5vw, 6.4rem);
-    background: var(--surface-1);
-}
-
-body.page-masticadas-integracion .mm-integration-evidence > .mm-canvas,
-body.page-masticadas-integracion .mm-ch-v2-intro > .mm-canvas {
-    max-width: var(--integration-wide);
-}
-
-body.page-masticadas-integracion .mm-integration-evidence .mm-v2-title {
-    max-width: 30ch;
-    margin-bottom: 3.2rem;
-}
-
-body.page-masticadas-integracion .mm-integration-testimonials {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 4rem;
-}
-
-body.page-masticadas-integracion .mm-integration-testimonials__item {
-    display: grid;
-    grid-template-rows: auto auto;
-    align-content: start;
-    min-width: 0;
-}
-
-body.page-masticadas-integracion .mm-integration-testimonials__item > figure:first-child {
+.mt-team :is(h1, h2, h3, h4, p, figure, blockquote, ul, li, figcaption) {
     margin: 0;
+    padding: 0;
+    border: 0;
 }
 
-body.page-masticadas-integracion .mm-integration-testimonials .mm-ch-v2-real__frame {
-    aspect-ratio: 1708 / 717;
-    background: var(--surface-1);
+.mt-team :is(h1, h2, h3, h4) {
+    font: 600 clamp(3.6rem, 4vw, 5.2rem)/1.08 var(--font-display);
+    letter-spacing: -.03em;
+    text-wrap: balance;
+    color: inherit;
 }
 
-body.page-masticadas-integracion .mm-integration-testimonials .mm-ch-v2-real__frame img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
+.mt-team :is(h3, h4) {
+    font-size: 2.4rem;
+    letter-spacing: -.015em;
+    line-height: 1.2;
 }
 
-body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial {
-    grid-template-rows: auto auto;
-    align-items: start;
-    justify-items: start;
-    margin: 2.4rem 0 0;
-    row-gap: 1.4rem;
-}
-
-body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial__quote {
-    max-width: none;
-    margin: 0;
-    font-size: clamp(2rem, 1.8vw, 2.2rem);
-    line-height: 1.55;
-    text-align: left;
+.mt-team p {
+    color: var(--muted);
     text-wrap: pretty;
 }
 
-body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-testimonial__cite {
-    grid-row: 2;
-    justify-content: flex-start;
-    justify-self: start;
-    margin: 0;
+.mt-team li {
+    list-style: none;
 }
 
-
-body.page-masticadas-integracion .mm-ch-v2-intro {
-    padding-block: clamp(4rem, 5vw, 6.4rem) 0;
-    background: var(--surface-0);
+.mt-wrap {
+    width: min(100% - clamp(4rem, 9vw, 10rem), 116rem);
+    margin-inline: auto;
+    padding-block: var(--space);
 }
 
-body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__grid {
-    grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr);
-    align-items: start;
-    gap: clamp(3.2rem, 4vw, 4.8rem);
+.mt-dark {
+    background: #1d2030;
 }
 
-body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__figure {
-    margin-top: .4rem;
+.mt-pair, .mt-problems, .mt-note, .mt-stories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: var(--gap);
 }
 
-body.page-masticadas-integracion .mm-ch-v2-intro .mm-campaign-bio-quote {
-    max-width: none;
-    margin: 2.8rem 0 0;
-    padding-left: 2rem;
-    border-left: 2px solid rgba(79,108,255,.45);
-    text-align: left;
+.mt-hero {
+    padding-top: clamp(4rem, 5vw, 7rem);
 }
 
-body.page-masticadas-integracion .mm-campaign-bio-quote blockquote {
-    font-size: 1.8rem;
-    line-height: 1.55;
-    text-align: left;
+.mt-hero h1 {
+    font-size: clamp(3.6rem, 4.6vw, 6rem);
+    line-height: 1.02;
 }
 
-body.page-masticadas-integracion .mm-campaign-bio-quote figcaption {
-    justify-content: flex-start;
+.mt-hero h1 span {
+    display: block;
+    color: #708aff;
 }
 
-body.page-masticadas-integracion .mm-masticadas-explore {
-    padding-top: clamp(3.2rem, 4vw, 4.8rem);
-    background: var(--surface-1);
+.mt-team :is(h1, h2) + p {
+    margin-top: 2.2rem;
 }
 
-@media (max-width: 800px) {
-    body.page-masticadas-integracion .mm-integration-testimonials,
-    body.page-masticadas-integracion .mm-ch-v2-intro .mm-intro__grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 3.2rem;
-    }
-
-    body.page-masticadas-integracion .mm-ch-v2 .mm-integration-testimonials .mm-ch-v2-testimonial {
-        grid-template-rows: auto auto;
-    }
-
-
-    /* One readable photograph per row on small screens, without a slider. */
-    body.page-masticadas-integracion .mm-integration-scenes {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 2.4rem;
-    }
-
-    body.page-masticadas-integracion .mm-integration-scenes > figure {
-        min-width: 0;
-        margin: 0;
-    }
-
+.mt-hero p, .mt-process h2 + p, .mt-note p {
+    font-size: 1.08em;
 }
 
-/* Fill gallery frames; the original uncropped files remain available in the lightbox. */
-body.page-masticadas-integracion .mm-integration-scenes img[src*="masticada-ruby"] {
-    object-position: 50% 50%;
+.mt-team .mt-action {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding: 1.6rem 2.6rem;
+    background: var(--blue);
+    color: white;
+    border-radius: 5rem;
+    font: 650 1.85rem/1.3 var(--font-display);
+    text-decoration: none;
+    text-align: center;
 }
 
-body.page-masticadas-integracion .mm-integration-scenes img[src*="masticada-wyeworks"] {
-    object-position: 50% 48%;
+.mt-action svg {
+    display: block;
+    width: 2.2rem;
+    height: 2.2rem;
+    fill: currentColor;
 }
 
-body.page-masticadas-integracion .mm-integration-scenes img[src*="silver-river-grupo"] {
-    object-position: 50% 50%;
+.mt-team a:focus-visible {
+    outline: 3px solid var(--paper);
+    outline-offset: 5px;
 }
 
-body.page-masticadas-integracion .mm-integration-testimonials img[src*="fernandez"] {
-    object-position: 50% 50%;
+.mt-team .mt-action:hover {
+    background: #354fc9;
 }
 
-body.page-masticadas-integracion .mm-integration-testimonials img[src*="pianopiano"] {
-    object-position: 50% 60%;
+.mt-team .mt-facts, .mt-clients .mt-wrap, .mt-clients ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2rem;
+    font: 450 1.65rem/1.35 var(--font-display);
 }
 
-body.page-masticadas-integracion .mm-integration-photo {
+.mt-team .mt-facts {
+    margin-top: 2rem;
+    color: var(--muted);
+}
+
+.mt-facts li + li::before {
+    content: "";
+    display: inline-block;
+    width: .4rem;
+    height: .4rem;
+    border-radius: 50%;
+    background: currentColor;
+    vertical-align: middle;
+    margin: 0 .8rem 0 -1.2rem;
+}
+
+.mt-team .mt-photo a:focus-visible {
+    outline: 3px solid #90a3ff;
+    outline-offset: -3px;
+}
+
+.mt-photo a {
+    display: block;
+    overflow: hidden;
+    border-radius: 1.4rem;
+    outline: 2px solid var(--paper);
+    outline-offset: -2px;
+    cursor: zoom-in;
+}
+
+.mt-photo img {
     display: block;
     width: 100%;
-    height: 100%;
-    cursor: zoom-in;
-    border-radius: inherit;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
-body.page-masticadas-integracion .mm-integration-photo img {
-    cursor: zoom-in;
-    transition: filter 140ms ease;
+.mt-lead img {
+    aspect-ratio: 6 / 5;
+    object-position: 43% center;
 }
 
-body.page-masticadas-integracion .mm-integration-photo:focus-visible {
-    outline: 2px solid var(--brand);
-    outline-offset: -4px;
+.mt-team .mt-photo figcaption {
+    margin-top: 1rem;
+    font: 400 1.5rem/1.4 var(--font-display);
+    color: #beb9af;
 }
 
-@media (hover: hover) {
-    body.page-masticadas-integracion .mm-integration-photo:hover img {
-        filter: brightness(1.04);
-    }
-}
-
-body.page-masticadas-integracion .pswp {
+.page-masticadas-integracion .pswp {
     z-index: 10000;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    body.page-masticadas-integracion .mm-integration-photo img {
-        transition: none;
-    }
+.mt-clients {
+    background: var(--paper);
+    color: #222535;
 }
 
-/* The Silver River excerpt stays light; the full account reads as prose. */
-body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote {
-    max-width: 72rem;
+.mt-clients .mt-wrap {
+    padding-block: 2.6rem;
+    justify-content: space-between;
 }
 
-body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote.is-expanded {
-    font-size: clamp(1.9rem, 1.8vw, 2.2rem);
-    font-style: normal;
-    text-align: left;
+.mt-clients p {
+    color: #484d63;
 }
 
-body.page-masticadas-integracion .mm-matias-quote p {
-    margin: 0 0 1.6rem;
-    font: inherit;
+.mt-clients ul {
+    font-size: 2.2rem;
+    font-weight: 600;
+    column-gap: clamp(2rem, 4vw, 5rem);
+}
+
+.mt-problems, .mt-note {
+    grid-template-columns: 2fr 3fr;
+}
+
+.mt-problems {
+    align-items: start;
+}
+
+.mt-problems h2 {
+    max-width: 13ch;
+}
+
+.mt-problems li {
+    font: 500 clamp(2.2rem, 2vw, 2.7rem)/1.32 var(--font-display);
+    text-wrap: pretty;
+}
+
+.mt-problems li + li {
+    margin-top: 2.2rem;
+    padding-top: 2.2rem;
+    border-top: 1px solid var(--rule);
+}
+
+.mt-end {
+    background: var(--blue);
+    color: white;
+}
+
+.mt-note {
+    background: #30416f;
+    margin-top: var(--gap);
+    padding: clamp(2.4rem, 4vw, 5rem);
+    border-radius: 1.6rem;
+}
+
+.mt-note p, .mt-end p, .mt-process h2 + p {
     color: inherit;
+}
+
+.mt-benefits > h2, .mt-end h2 {
+    font-size: clamp(4rem, 5vw, 6.4rem);
+}
+
+.mt-benefits .mt-pair {
+    align-items: start;
+    margin-top: clamp(3rem, 4vw, 5rem);
+}
+
+.mt-benefits .mt-pair > div {
+    padding-top: 2.4rem;
+    border-top: 1px solid var(--rule);
+}
+
+.mt-team :is(h3, h4) + p {
+    margin-top: 1rem;
+}
+
+.mt-team .mt-voices {
+    margin: var(--space) 0 3.2rem;
+    font-size: clamp(2.8rem, 3vw, 3.6rem);
+}
+
+.mt-stories {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(2rem, 3vw, 3.6rem);
+    align-items: stretch;
+}
+
+.mt-story, .mt-account {
+    display: flex;
+    flex-direction: column;
+}
+
+.mt-story h4 {
+    margin: 2.4rem 0 1rem;
+}
+
+.mt-account {
+    flex: 1;
+    gap: 1.4rem;
+}
+
+.mt-account blockquote {
+    font: italic 400 1.9rem/1.5 var(--font-post-body);
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+.mt-account blockquote > span {
+    color: #708aff;
+    font-size: 1.8em;
+    font-weight: 600;
+    line-height: 0;
+    vertical-align: -.3em;
+    margin-right: .06em;
+}
+
+.mt-followup {
+    margin-top: 1.2rem;
+    text-align: center;
+}
+
+.mt-team .mt-by {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: auto;
+    font: 400 1.55rem/1.35 var(--font-display);
+    color: #c1bcb3;
     text-align: left;
 }
 
-body.page-masticadas-integracion .mm-matias-quote p:last-child {
-    margin-bottom: 0;
+.mt-by img {
+    width: 4.8rem;
+    height: 4.8rem;
+    border-radius: 50%;
+    border: 2px solid var(--paper);
+    object-fit: cover;
 }
 
-body.page-masticadas-integracion .mm-matias-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 4.4rem;
-    padding: 0 .4rem;
-    margin: -.4rem 0 0;
-    border: 0;
-    background: transparent;
-    color: var(--ink-2);
-    font-family: var(--font-display);
-    font-size: 1.5rem;
-    line-height: 1.4;
+.mt-by strong {
+    display: block;
+    font-size: 1.7rem;
+    color: var(--paper);
+}
+
+.mt-process h3, .mt-bio .mt-account {
+    margin-top: 3rem;
+}
+
+.mt-scenes {
+    display: grid;
+    gap: 2rem;
+}
+
+.mt-scenes img {
+    aspect-ratio: 1.6;
+}
+
+.mt-bio {
+    grid-template-columns: 2fr 3.2fr;
+}
+
+.mt-bio .mt-photo img {
+    aspect-ratio: 4 / 5;
+    object-position: center 28%;
+}
+
+.mt-bio p + p {
+    margin-top: 1.6rem;
+}
+
+.mt-bio blockquote {
+    color: var(--paper);
+}
+
+.mt-end {
+    text-align: center;
+}
+
+.mt-end h2 {
+    max-width: 25ch;
+    margin-inline: auto;
+}
+
+.mt-end h2 + p {
+    text-wrap: balance;
+}
+
+.mt-end .mt-action {
+    margin-top: 2.8rem;
+    background: var(--paper);
+    color: #1d2030;
+}
+
+.mt-end .mt-action:hover {
+    background: white;
+}
+
+.mt-end .mt-mail {
+    margin-top: 2.4rem;
+    font: 400 1.7rem/1.5 var(--font-display);
+}
+
+.mt-mail a {
+    color: inherit;
     text-decoration: underline;
-    text-underline-offset: .2em;
-    cursor: pointer;
+    text-underline-offset: .15em;
 }
 
-body.page-masticadas-integracion .mm-matias-toggle:hover {
-    color: var(--ink);
-}
+@media (max-width: 900px) {
+    .mt-stories, .mt-pair, .mt-note, .mt-problems {
+        grid-template-columns: 1fr;
+    }
 
-body.page-masticadas-integracion .mm-matias-toggle:focus-visible {
-    outline: 2px solid var(--brand);
-    outline-offset: 4px;
-}
+    .mt-wrap {
+        max-width: 62rem;
+    }
 
-body.page-masticadas-integracion .mm-matias-toggle:focus:not(:focus-visible) {
-    outline: none;
-    box-shadow: none;
-}
+    .mt-hero, .mt-clients {
+        text-align: center;
+    }
 
-@media (min-width: 801px) {
-    body.page-masticadas-integracion .mm-ch-v2-real .mm-ch-v2-testimonial {
-        max-width: 76.8rem;
+    .mt-hero h1 {
+        font-size: clamp(3.3rem, 8.1vw, 5.1rem);
+    }
+
+    .mt-team .mt-facts, .mt-clients .mt-wrap, .mt-clients ul {
+        justify-content: center;
+    }
+
+    .mt-team .mt-facts {
+        gap: .6rem 1.6rem;
+    }
+
+    .mt-facts li + li::before {
+        display: none;
+    }
+
+    .mt-lead img {
+        aspect-ratio: 2000 / 1126;
+    }
+
+    .mt-clients ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+        font-size: clamp(1.6rem, 4.8vw, 1.9rem);
+        gap: 1.2rem;
+    }
+
+    .mt-note {
+        gap: 1.6rem;
+    }
+
+    .mt-team h2 {
+        font-size: clamp(3.2rem, 7.5vw, 4.4rem);
+    }
+
+    .mt-stories {
+        gap: 4.4rem;
+    }
+
+    .mt-bio .mt-photo {
+        width: min(70%, 30rem);
+        justify-self: center;
     }
 }
 
-/* Keep the expanded account, signature and disclosure on the same reading edge. */
-body.page-masticadas-integracion .mm-ch-v2 .mm-matias-quote.is-expanded ~ .mm-testimonial__cite,
-body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
-    width: min(100%, 72rem);
-    justify-self: center;
-    justify-content: flex-start;
-}
+@media (max-width: 480px) {
+    .mt-team .mt-action {
+        padding-inline: 1.6rem;
+        font-size: 1.7rem;
+    }
 
-body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
-    margin-top: -1.4rem;
-    padding-inline: 0;
-}
+    .mt-team .mt-facts {
+        font-size: 1.5rem;
+    }
 
-@media (max-width: 560px) {
-    body.page-masticadas-integracion .mm-matias-quote.is-expanded ~ .mm-matias-toggle {
-        margin-top: -1.2rem;
+    .mt-hero {
+        padding-block: 3.6rem;
     }
 }

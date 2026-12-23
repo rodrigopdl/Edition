@@ -4,31 +4,6 @@
 
     function init() {
         if (!document.body.classList.contains('page-masticadas-integracion')) return;
-        var quote = document.getElementById('matias-quote');
-        var brief = document.getElementById('matias-brief');
-        var full = document.getElementById('matias-full');
-        var toggle = document.querySelector('.mm-matias-toggle');
-        if (quote && brief && full && toggle) {
-            var animation;
-            toggle.hidden = false;
-            toggle.addEventListener('click', function () {
-                var previousHeight = quote.getBoundingClientRect().height;
-                if (animation) animation.cancel();
-                var expand = toggle.getAttribute('aria-expanded') !== 'true';
-                brief.hidden = expand;
-                full.hidden = !expand;
-                toggle.setAttribute('aria-expanded', String(expand));
-                toggle.textContent = expand ? 'Leer menos' : 'Leer más';
-                quote.classList.toggle('is-expanded', expand);
-                if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && quote.animate) {
-                    animation = quote.animate([
-                        {height: previousHeight + 'px', overflow: 'hidden'},
-                        {height: quote.getBoundingClientRect().height + 'px', overflow: 'hidden'}
-                    ], {duration: 220, easing: 'ease-out'});
-                }
-            });
-        }
-
         var root = document.querySelector('.pswp');
         var links = Array.from(document.querySelectorAll('[data-integration-photo]'));
         if (!root || typeof PhotoSwipe !== 'function' || typeof PhotoSwipeUI_Default !== 'function') return;

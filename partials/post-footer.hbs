@@ -1,6 +1,5 @@
 {{!-- Orden tras el post (compartir ya quedó dentro del article, pegado al
-     contenido): suscripción a Bocados → "¿Seguimos masticando?" → "Otros
-     bocados" → comentarios. --}}
+     contenido): suscripción a Bocados → Masticadas para equipos → artículos relacionados → comentarios. --}}
 
 {{!-- Suscripción a Bocados (se omite en posts con paywall para no apilar dos
      pedidos de email). --}}
@@ -19,15 +18,16 @@
         <div class="mm-post-masticadas__inner">
             {{> "masticada-plate"}}
             <div class="mm-post-masticadas__copy">
-                <h2 id="post-masticadas-title">¿Y si seguimos masticando en equipo?</h2>
-                <a href="/masticadas/" class="mm-btn mm-btn--primary">Conocé las masticadas</a>
+                <h2 id="post-masticadas-title">¿Y si llevamos esta conversación <span class="mm-accent">a tu equipo?</span></h2>
+                <p>Regalales 90 minutos para salir del piloto automático, conocerse mejor y trabajar mejor juntos.</p>
+                <a href="/masticadas-bestia/" class="mm-btn mm-btn--primary">Conocé las masticadas</a>
             </div>
         </div>
     </aside>
 {{/is}}
 {{/post}}
 
-{{!-- "Otros bocados" (related). Siempre renderiza: usa las tags/id del post,
+{{!-- Artículos relacionados. Siempre renderiza: usa las tags/id del post,
      que solo resuelven fuera del bloque post. --}}
 {{#if @custom.show_related_posts}}
     {{> "related-posts"}}
